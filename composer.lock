@@ -3618,27 +3618,29 @@
         },
         {
             "name": "teapot/status-code",
-            "version": "2.5.0",
+            "version": "2.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/teapot-php/status-code.git",
-                "reference": "37668b9c1dd756e54bca489fb5c62c14223cb87e"
+                "reference": "f2fa8bec7a9d5c0237e97b43f938036a1c544b56"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/teapot-php/status-code/zipball/37668b9c1dd756e54bca489fb5c62c14223cb87e",
-                "reference": "37668b9c1dd756e54bca489fb5c62c14223cb87e",
+                "url": "https://api.github.com/repos/teapot-php/status-code/zipball/f2fa8bec7a9d5c0237e97b43f938036a1c544b56",
+                "reference": "f2fa8bec7a9d5c0237e97b43f938036a1c544b56",
                 "shasum": ""
             },
             "require": {
-                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.48.2",
-                "ergebnis/php-cs-fixer-config": "^6.56.1",
-                "phpstan/phpstan": "^2.1.32",
-                "phpstan/phpstan-deprecation-rules": "^2.0.3",
-                "phpstan/phpstan-strict-rules": "^2.0.7"
+                "ergebnis/composer-normalize": "^2.59.0",
+                "ergebnis/php-cs-fixer-config": "^6.69.0",
+                "ergebnis/rector-config": "~0.5.0",
+                "phpstan/phpstan": "^2.3.7",
+                "phpstan/phpstan-deprecation-rules": "^2.0.6",
+                "phpstan/phpstan-strict-rules": "^2.1.2",
+                "phpunit/phpunit": "^9.6.39"
             },
             "type": "library",
             "autoload": {
@@ -3667,9 +3669,9 @@
             ],
             "support": {
                 "issues": "https://github.com/teapot-php/status-code/issues",
-                "source": "https://github.com/teapot-php/status-code/tree/2.5.0"
+                "source": "https://github.com/teapot-php/status-code/tree/2.6.0"
             },
-            "time": "2025-11-20T08:53:39+00:00"
+            "time": "2026-12-02T11:48:26+00:00"
         },
         {
             "name": "theseer/tokenizer",
