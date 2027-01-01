@@ -42,7 +42,7 @@ jobs:
           # The locked legs install what composer.lock pins. The lowest and
           # highest legs resolve, and each Symfony major raises its PHP floor,
           # so the runner PHP picks the branch of the symfony/cache constraint:
-          # 8.1 takes ^6.4, 8.3 takes ^7.0, 8.4 takes ^8.0.
+          # 8.1 takes ^6.4.53, 8.3 takes ^7.4.27, 8.4 takes ^8.2.2.
           - { php: '8.1', deps: locked }
           - { php: '8.3', deps: locked }
           - { php: '8.1', deps: lowest }
