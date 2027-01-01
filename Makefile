@@ -44,4 +44,4 @@ test-data:
 
 .PHONY: test
 test: test-data
-	./vendor/bin/phpunit tests
+	./vendor/bin/phpunit --fail-on-warning --fail-on-notice --display-warnings --display-notices tests
