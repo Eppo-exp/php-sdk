@@ -47,15 +47,8 @@ final class RuleEvaluatorTest extends TestCase
     private Rule $ruleWithPreciseMatchesCondition;
     private Rule $ruleWithNotMatchesConditionCondition;
 
-    /**
-     * @param string|null $name
-     * @param array $data
-     * @param string $dataName
-     */
-    public function __construct(?string $name = null, array $data = [], string $dataName = '')
+    protected function setUp(): void
     {
-        parent::__construct($name, $data, $dataName);
-
         $this->rockAndRollLegendRule = new Rule(
             [
                 new Condition('age', 'GTE', 40),
