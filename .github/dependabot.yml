@@ -9,7 +9,8 @@ updates:
       day: monday
     open-pull-requests-limit: 5
     # This is a library. Widen the declared range, and keep the old versions
-    # that consumers still resolve.
+    # that consumers still resolve. Versions with a known vulnerability are the
+    # exception: raise the range past them.
     versioning-strategy: widen
     # Let the ecosystem vet a release before we take it. Security updates ignore
     # cooldown, so an advisory fix still arrives at once.
